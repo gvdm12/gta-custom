@@ -133,10 +133,10 @@ func _build_roads() -> void:
 	_add_road(northern_lane, 4.5, asphalt_material)
 	_add_road(southern_lane, 5.5, shoulder_material)
 	_add_road(southern_lane, 4.5, asphalt_material)
-	_add_street_name(Vector3(-12, 0.08, -9), "УЛИЦА ЛЕЩИНСКОГО", 0.0)
-	_add_street_name(Vector3(-103, 0.08, -31), "УЛИЦА КРАСНОФЛОТСКАЯ", 0.0)
-	_add_street_name(Vector3(61, 0.08, -83), "УЛИЦА ЛЕСХОЗНАЯ", 0.0)
-	_add_street_name(Vector3(-146, 0.08, 116), "УЛИЦА ЛЕНИНГРАДСКАЯ", 0.0)
+	_add_street_name(Vector3(-12, 0.08, -14), "УЛИЦА ЛЕЩИНСКОГО", 0.0)
+	_add_street_name(Vector3(-111, 0.08, -34), "УЛИЦА КРАСНОФЛОТСКАЯ", 0.0)
+	_add_street_name(Vector3(72, 0.08, -91), "УЛИЦА ЛЕСХОЗНАЯ", 0.0)
+	_add_street_name(Vector3(-166, 0.08, 132), "УЛИЦА ЛЕНИНГРАДСКАЯ", 0.0)
 
 func _add_road(path: Array[Vector3], width: float, material: Material) -> void:
 	var samples := _smooth_path(path, 7)
@@ -304,7 +304,7 @@ func _build_village_details() -> void:
 	for i in range(12):
 		var x := -175.0 + float(i) * 31.0
 		_add_utility_pole(Vector3(x, 0, -42.0 + sin(float(i) * 0.6) * 5.0))
-	_add_street_name(Vector3(0, 0.12, 0), "КАРАБУДАХКЕНТ", 0.0)
+	_add_street_name(Vector3(-188, 0.08, 55), "КАРАБУДАХКЕНТ", 0.0)
 
 func _add_utility_pole(pos: Vector3) -> void:
 	var pole := MeshInstance3D.new()
