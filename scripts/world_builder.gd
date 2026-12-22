@@ -64,7 +64,7 @@ func _build_map() -> void:
 	_add_box(Vector3(0, -0.015, 0), Vector3(ROAD_WIDTH, 0.13, MAP_HALF_SIZE * 2.0), materials["road"], false)
 	# Sidewalks along both sides of each road.
 	for offset in [-1.0, 1.0]:
-		var side := offset * (ROAD_WIDTH * 0.5 + 1.0)
+		var side: float = float(offset) * (ROAD_WIDTH * 0.5 + 1.0)
 		_add_box(Vector3(0, 0.04, side), Vector3(MAP_HALF_SIZE * 2.0, 0.22, 1.6), materials["sidewalk"], false)
 		_add_box(Vector3(side, 0.04, 0), Vector3(1.6, 0.22, MAP_HALF_SIZE * 2.0), materials["sidewalk"], false)
 	# Short dashed lane markings.
