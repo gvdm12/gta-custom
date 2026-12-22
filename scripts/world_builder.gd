@@ -118,7 +118,7 @@ func _create_ground() -> void:
 	var shape := BoxShape3D.new()
 	shape.size = Vector3(WORLD_SIZE, 1.0, WORLD_SIZE)
 	collision.shape = shape
-	collision.position.y = -0.56
+	collision.position.y = -0.485
 	ground_body.add_child(collision)
 	add_child(ground_body)
 
